@@ -1,0 +1,8 @@
+{
+  "name": "Revival Ministry Bible Study",
+  "description": "A comprehensive Bible study application with community features, resource management, and location-based study group information. Powered by AI for daily inspiration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
